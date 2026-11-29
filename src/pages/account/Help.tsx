@@ -14,10 +14,6 @@ export default function Help() {
           <p className="text-[13px] text-muted">Email us</p>
           <p className="mt-1 text-[15px] font-medium text-white">{site.email}</p>
         </a>
-        <a href={site.phoneHref} className="rounded-card border border-line p-5 transition-colors hover:border-accent">
-          <p className="text-[13px] text-muted">Call us</p>
-          <p className="mt-1 text-[15px] font-medium text-white">{site.phone}</p>
-        </a>
         <a
           href={site.instagram}
           target="_blank"

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { MessageCircle, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
 import { site } from "@/config/site";
 import FaqSection from "./home/FaqSection";
 
@@ -33,29 +33,12 @@ export default function Support() {
             We’re here to help
           </h1>
           <p className="mx-auto mt-3 max-w-[560px] text-[16px] leading-[26px] text-body">
-            Questions about an order, sizing, returns, or customization? Message us on WhatsApp for
-            the quickest reply, or reach us any way you like.
+            Questions about an order, sizing, returns, or customization? Email us or send a DM on
+            Instagram and we'll get back to you.
           </p>
 
-          {/* Primary WhatsApp CTA — chat directly instead of only calling */}
-          <a
-            href={site.whatsappHref}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-8 inline-flex items-center justify-center gap-2.5 rounded-btn bg-accent px-7 py-3.5 text-[15px] font-medium text-white transition hover:scale-[1.02] hover:bg-accent-bright"
-          >
-            <MessageCircle className="size-5" />
-            Chat on WhatsApp
-          </a>
 
-          <div className="mx-auto mt-10 grid max-w-[640px] grid-cols-1 gap-4 sm:grid-cols-3">
-            <ContactCard
-              href={site.whatsappHref}
-              external
-              icon={<MessageCircle className="size-5" />}
-              title="WhatsApp"
-              value={site.phone}
-            />
+          <div className="mx-auto mt-10 grid max-w-[460px] grid-cols-1 gap-4 sm:grid-cols-2">
             <ContactCard
               href={site.emailHref}
               icon={<Mail className="size-5" />}

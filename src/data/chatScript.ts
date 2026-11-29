@@ -33,6 +33,6 @@ export const quickReplies: QuickReply[] = [
   },
   {
     label: "Talk to a human",
-    answer: `Our team is happy to help. Reach us at ${site.email} or ${site.phone}, or DM us ${site.instagramHandle} on Instagram.`,
+    answer: `Our team is happy to help. Reach us at ${site.email}, or DM us ${site.instagramHandle} on Instagram.`,
   },
 ];

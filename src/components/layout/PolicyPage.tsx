@@ -107,11 +107,6 @@ export default function PolicyPage({
               <a href={site.emailHref} className="font-medium text-accent hover:underline">
                 {site.email}
               </a>
-              <br />
-              Phone:{" "}
-              <a href={site.phoneHref} className="font-medium text-accent hover:underline">
-                {site.phone}
-              </a>
             </p>
           </section>
 

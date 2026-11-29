@@ -141,7 +141,7 @@ export default function Addresses() {
               // compile `pattern` with, and an invalid pattern is ignored
               // outright — so the character class stays deliberately narrow.
               pattern="[0-9+\s\-]{10,16}"
-              title="A phone number Shopify can reach, e.g. +91 91500 02116"
+              title="A phone number Shopify can reach, e.g. +91 98765 43210"
               value={draft.phone}
               onChange={(e) => set("phone", e.target.value)}
             />
