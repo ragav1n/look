@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ShoppingBag } from "lucide-react";
 import authPhoto from "@/assets/auth-mirror-lace.jpg";
-import logoWhite from "@/assets/look-logo-white.png";
+import logoWhite from "@/assets/look-logo-white-xmas.svg";
 
 /* Figma auth (Login 1:6446 / Signup 1:6486): split layout, editorial photo
    left, form right, Google auth. */
@@ -43,7 +43,7 @@ export default function AuthShell({
       <div className="accent-bloom accent-bloom-panel flex items-center justify-center px-6 py-12">
         <div className="animate-auth-panel w-full max-w-[384px]">
           <Link to="/" aria-label="LOOK — home">
-            <img src={logoWhite} alt="LOOK" className="h-8 w-auto object-contain" />
+            <img src={logoWhite} alt="LOOK" className="h-[48px] w-auto object-contain" />
           </Link>
           <h1 className="mt-8 font-display text-[28px] leading-[36px] font-medium text-white">
             {title}

@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { Search } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import SearchBox from "@/components/layout/SearchBox";
-import logoWhite from "@/assets/look-logo-white.png";
+import logoWhite from "@/assets/look-logo-white-xmas.svg";
 import iconUser from "@/assets/icon-user.svg";
 import iconWishlist from "@/assets/icon-wishlist-nav.svg";
 import iconCart from "@/assets/icon-cart.svg";
@@ -112,7 +112,7 @@ export default function Navbar() {
           <img
             src={logoWhite}
             alt="LOOK"
-            className="h-[30px] w-auto max-w-full object-contain min-[360px]:h-[38px]"
+            className="h-[45px] w-auto max-w-full object-contain min-[360px]:h-[57px]"
           />
         </Link>
 

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail } from "lucide-react";
 import { site } from "@/config/site";
-import logoWhite from "@/assets/look-logo-white.png";
+import logoWhite from "@/assets/look-logo-white-xmas.svg";
 
 /* Inline Instagram glyph (currentColor) — this lucide version ships no brand icons. */
 function InstagramGlyph({ className = "" }: { className?: string }) {
