@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, Tag } from "lucide-react";
-import Fireworks from "@/components/Fireworks";
 import Modal from "@/components/ui/Modal";
 import { useApplyPromo, type PromoApplyResult } from "@/hooks/useApplyPromo";
 import { usePromo } from "@/hooks/usePromo";
@@ -48,7 +47,7 @@ interface Props {
    `promo` metaobject has "Show in popup poster" ticked, and unticking it
    retires the poster with no deploy. What it shows is the artwork, which lives
    here. The whole picture is the Shop Now link, since that's what the artwork
-   tells the shopper to tap. A few crackers go off over it as it opens.
+   tells the shopper to tap.
 
    Shown once per browser session (see lib/posterSession for why). The
    session check is read once on mount, the same way PageShell reads it, so
@@ -58,7 +57,6 @@ export default function LaunchOfferPopup({ onDismiss }: Props) {
   const promo = usePromo();
   const [alreadySeen] = useState(posterSeenThisSession);
   const [open, setOpen] = useState(false);
-  const [sparkling, setSparkling] = useState(false);
   const { apply, busy } = useApplyPromo(promo);
   const [taken, setTaken] = useState<PromoApplyResult | null>(null);
   const takenTimer = useRef(0);
@@ -82,7 +80,6 @@ export default function LaunchOfferPopup({ onDismiss }: Props) {
          counts, even if the shopper reloads instead of dismissing it. */
       markPosterSeen();
       setOpen(true);
-      setSparkling(true);
     });
     return () => {
       live = false;
@@ -214,7 +211,6 @@ export default function LaunchOfferPopup({ onDismiss }: Props) {
           </svg>
         </button>
       </Modal>
-      {sparkling && <Fireworks onDone={() => setSparkling(false)} />}
     </>
   );
 }
